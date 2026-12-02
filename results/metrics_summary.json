@@ -1,0 +1,304 @@
+{
+  "dataset_audit": {
+    "raw_rows": 5000,
+    "raw_cols": 14,
+    "missing_values": 0,
+    "exact_duplicate_rows": 0,
+    "negative_experience_rows": 52,
+    "positive_class_count": 480,
+    "positive_class_rate": 0.096,
+    "feature_profile_duplicates_excluding_ids": 13
+  },
+  "split": {
+    "train_rows": 4000,
+    "train_positives": 384,
+    "test_rows": 1000,
+    "test_positives": 96
+  },
+  "selected_model_by_cv_f1": "Random Forest",
+  "cv_summary": {
+    "Logistic Regression": {
+      "best_params": {
+        "clf__C": 1,
+        "clf__penalty": "l1",
+        "clf__solver": "liblinear"
+      },
+      "cv_f1_mean": 0.709523631367534,
+      "cv_f1_std": 0.05118048272838474,
+      "oof_train_metrics": {
+        "accuracy": 0.951,
+        "balanced_accuracy": 0.8041459255162242,
+        "precision": 0.8241379310344827,
+        "recall": 0.6223958333333334,
+        "f1": 0.7091988130563798,
+        "roc_auc": 0.9554706224649705,
+        "pr_auc": 0.8035043807663381,
+        "tn": 3565,
+        "fp": 51,
+        "fn": 145,
+        "tp": 239
+      }
+    },
+    "Decision Tree": {
+      "best_params": {
+        "clf__criterion": "gini",
+        "clf__max_depth": 10,
+        "clf__min_samples_leaf": 10,
+        "clf__min_samples_split": 2
+      },
+      "cv_f1_mean": 0.9099893829404854,
+      "cv_f1_std": 0.014748493155373042,
+      "oof_train_metrics": {
+        "accuracy": 0.98275,
+        "balanced_accuracy": 0.9392514749262537,
+        "precision": 0.9315068493150684,
+        "recall": 0.8854166666666666,
+        "f1": 0.9078771695594126,
+        "roc_auc": 0.9841567858130531,
+        "pr_auc": 0.9543569205080744,
+        "tn": 3591,
+        "fp": 25,
+        "fn": 44,
+        "tp": 340
+      }
+    },
+    "K-Nearest Neighbors": {
+      "best_params": {
+        "clf__metric": "euclidean",
+        "clf__n_neighbors": 3,
+        "clf__weights": "distance"
+      },
+      "cv_f1_mean": 0.6939841573434986,
+      "cv_f1_std": 0.04524356152371095,
+      "oof_train_metrics": {
+        "accuracy": 0.95175,
+        "balanced_accuracy": 0.7836121865781711,
+        "precision": 0.8804780876494024,
+        "recall": 0.5755208333333334,
+        "f1": 0.6960629921259842,
+        "roc_auc": 0.8909958920999261,
+        "pr_auc": 0.7394755416387656,
+        "tn": 3586,
+        "fp": 30,
+        "fn": 163,
+        "tp": 221
+      }
+    },
+    "Random Forest": {
+      "best_params": {
+        "clf__max_depth": null,
+        "clf__min_samples_leaf": 1,
+        "clf__min_samples_split": 2,
+        "clf__n_estimators": 50
+      },
+      "cv_f1_mean": 0.9131404001307256,
+      "cv_f1_std": 0.014567400608675042,
+      "oof_train_metrics": {
+        "accuracy": 0.984,
+        "balanced_accuracy": 0.9317961836283186,
+        "precision": 0.9624277456647399,
+        "recall": 0.8671875,
+        "f1": 0.9123287671232877,
+        "roc_auc": 0.9947081259218289,
+        "pr_auc": 0.9718273160740276,
+        "tn": 3603,
+        "fp": 13,
+        "fn": 51,
+        "tp": 333
+      }
+    }
+  },
+  "test_results": [
+    {
+      "model": "Random Forest",
+      "cv_f1_mean": 0.9131404001307256,
+      "cv_f1_std": 0.014567400608675042,
+      "oof_roc_auc": 0.9947081259218289,
+      "oof_pr_auc": 0.9718273160740276,
+      "accuracy": 0.995,
+      "balanced_accuracy": 0.9832688053097345,
+      "precision": 0.9789473684210527,
+      "recall": 0.96875,
+      "f1": 0.9738219895287958,
+      "roc_auc": 0.9991530696902655,
+      "pr_auc": 0.9931947402921909,
+      "tn": 902,
+      "fp": 2,
+      "fn": 3,
+      "tp": 93
+    },
+    {
+      "model": "Decision Tree",
+      "cv_f1_mean": 0.9099893829404854,
+      "cv_f1_std": 0.014748493155373042,
+      "oof_roc_auc": 0.9841567858130531,
+      "oof_pr_auc": 0.9543569205080744,
+      "accuracy": 0.987,
+      "balanced_accuracy": 0.9695335545722714,
+      "precision": 0.9191919191919192,
+      "recall": 0.9479166666666666,
+      "f1": 0.9333333333333333,
+      "roc_auc": 0.9983983222713864,
+      "pr_auc": 0.9865311331739528,
+      "tn": 896,
+      "fp": 8,
+      "fn": 5,
+      "tp": 91
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_f1_mean": 0.709523631367534,
+      "cv_f1_std": 0.05118048272838474,
+      "oof_roc_auc": 0.9554706224649705,
+      "oof_pr_auc": 0.8035043807663381,
+      "accuracy": 0.953,
+      "balanced_accuracy": 0.8250368731563422,
+      "precision": 0.810126582278481,
+      "recall": 0.6666666666666666,
+      "f1": 0.7314285714285714,
+      "roc_auc": 0.9630577064896755,
+      "pr_auc": 0.8266436077900849,
+      "tn": 889,
+      "fp": 15,
+      "fn": 32,
+      "tp": 64
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "cv_f1_mean": 0.6939841573434986,
+      "cv_f1_std": 0.04524356152371095,
+      "oof_roc_auc": 0.8909958920999261,
+      "oof_pr_auc": 0.7394755416387656,
+      "accuracy": 0.959,
+      "balanced_accuracy": 0.8143897492625369,
+      "precision": 0.9104477611940298,
+      "recall": 0.6354166666666666,
+      "f1": 0.7484662576687117,
+      "roc_auc": 0.9190058075221238,
+      "pr_auc": 0.7938734336256814,
+      "tn": 898,
+      "fp": 6,
+      "fn": 35,
+      "tp": 61
+    }
+  ],
+  "threshold_sensitivity_train_oof": {
+    "oof_optimal_threshold": 0.4,
+    "oof_optimal_train_f1": 0.9194805194805195,
+    "test_at_default_predict": {
+      "accuracy": 0.995,
+      "balanced_accuracy": 0.9832688053097345,
+      "precision": 0.9789473684210527,
+      "recall": 0.96875,
+      "f1": 0.9738219895287958,
+      "roc_auc": 0.9991530696902655,
+      "pr_auc": 0.9931947402921909,
+      "tn": 902,
+      "fp": 2,
+      "fn": 3,
+      "tp": 93
+    },
+    "test_at_oof_threshold": {
+      "accuracy": 0.99,
+      "balanced_accuracy": 0.9805033185840708,
+      "precision": 0.93,
+      "recall": 0.96875,
+      "f1": 0.9489795918367347,
+      "roc_auc": 0.9991530696902655,
+      "pr_auc": 0.9931947402921909,
+      "tn": 897,
+      "fp": 7,
+      "fn": 3,
+      "tp": 93
+    }
+  },
+  "rf_feature_importance_train_only": [
+    {
+      "feature": "Annual_Income",
+      "importance": 0.24110447742377636
+    },
+    {
+      "feature": "Education_Level",
+      "importance": 0.18002220235428068
+    },
+    {
+      "feature": "Avg_Spending",
+      "importance": 0.15731948864582782
+    },
+    {
+      "feature": "Family_size",
+      "importance": 0.10022436152144922
+    },
+    {
+      "feature": "Income_to_Spending_Ratio",
+      "importance": 0.0780543593710728
+    },
+    {
+      "feature": "Financial_Products_Count",
+      "importance": 0.04924613529896924
+    },
+    {
+      "feature": "Has_CD_Account",
+      "importance": 0.04685469983086641
+    },
+    {
+      "feature": "Experience_to_Age_Ratio",
+      "importance": 0.034621515821283394
+    },
+    {
+      "feature": "Age",
+      "importance": 0.03142796707140869
+    },
+    {
+      "feature": "Mortgage",
+      "importance": 0.03021739555327341
+    },
+    {
+      "feature": "Years_Experience",
+      "importance": 0.028305254182724168
+    },
+    {
+      "feature": "Has_CreditCard",
+      "importance": 0.007902132507188755
+    },
+    {
+      "feature": "Uses_Online_Banking",
+      "importance": 0.005586857094783504
+    },
+    {
+      "feature": "Has_Securities_Account",
+      "importance": 0.004708666874224234
+    },
+    {
+      "feature": "Has_Mortgage",
+      "importance": 0.004404486448871458
+    }
+  ],
+  "best_model_classification_report": {
+    "No Loan": {
+      "precision": 0.9966850828729282,
+      "recall": 0.9977876106194691,
+      "f1-score": 0.9972360420121614,
+      "support": 904.0
+    },
+    "Has Loan": {
+      "precision": 0.9789473684210527,
+      "recall": 0.96875,
+      "f1-score": 0.9738219895287958,
+      "support": 96.0
+    },
+    "accuracy": 0.995,
+    "macro avg": {
+      "precision": 0.9878162256469905,
+      "recall": 0.9832688053097345,
+      "f1-score": 0.9855290157704786,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 0.9949822622855481,
+      "recall": 0.995,
+      "f1-score": 0.9949882929737582,
+      "support": 1000.0
+    }
+  }
+}

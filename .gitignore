@@ -1,0 +1,20 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Datasets (do not commit raw customer datasets)
+data/*.csv
+data/*.xlsx
+data/*.parquet
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
